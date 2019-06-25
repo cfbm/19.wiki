@@ -28,7 +28,7 @@ Due to the nature of Madden 19, we were only able to include 32 total teams. We 
 * UCF  
 * UCLA  
 * USC  
-* Virginia Tech  
+* Virginia Tech
+* Washington   
 * West Virginia  
 * Wisconsin  
-* Washington 
