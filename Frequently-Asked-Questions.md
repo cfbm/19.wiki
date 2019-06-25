@@ -31,3 +31,22 @@ We will not be officially providing one for this mod. However, anybody is free t
 ### May I have access to the actual contents of the mod?
 
 No, as of right now, we are not giving out the source files of the mod.
+
+***
+
+### I want to help work on the mod. How do I get involved?
+
+Please join the [Madden Modding Community Discord](https://discord.gg/nwpTCT3) and get in touch with us there. If we feel you are a good fit, you will be able to help contribute to this mod.
+
+***
+
+### Does this mod cost money?
+
+The mod itself is available completely free. The only cost to you is purchasing Madden 19 and having a computer that can run the game.
+
+***
+
+### How do I donate to you?
+
+We are not taking donations at this time. Please just share the mod with your friends and enjoy some college football
+
