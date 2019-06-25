@@ -1,7 +1,3 @@
-![CFBM19 logo](https://i.imgur.com/8ScJYvH.png) 
-
-# Home
-
 ## Welcome
 
 Use this wiki to help figure out how to get up and going, how to fix problems, and any other information pertaining to the mod
