@@ -1,7 +1,3 @@
-![CFBM19 logo](https://i.imgur.com/8ScJYvH.png) 
-
-# Installation
-
 Follow along to learn how to successfully install CFBM19 and get to playing.
 
 ## Prerequisites
