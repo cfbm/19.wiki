@@ -39,3 +39,18 @@ Lastly, make sure that you have Admin rights and permissions over Frost Mod Mana
 ***
 
 ## In-Game Issues
+
+### None of the team names are loaded. I just see NFL names.
+
+You need to load the roster. To do this, download the latest one from EA Share:
+
+1. Navigate to the Setting Cog
+2. Select _Share & Manage Files_
+3. Select _Download Community Files_
+4. Search (Y) for user ID "dweeks83"
+5. Select the _CFBM19_ Roster and download
+6. Go back to _Share & Manage Files_
+7. Select _Load and Delete Files_
+8. Load the _CFBM19_ roster
+
+The latest roster should be loaded. You may have to go to _Load and Delete Files_ every time you open Madden. The roster file is also included with the download for the mod, but that is not guarenteed to be the latest one
