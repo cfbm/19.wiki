@@ -4,6 +4,19 @@ No, this is a mod that only works on the PC version of Madden 19. Modding the co
 
 ***
 
+###  Does this work on Mac?
+
+No, this is a mod that only works on Windows. You can try getting Windows running on your Mac, but there are no guarentees the game will even run well.
+
+***
+
+###  Does this work on pirated copies of Madden?
+
+No, you must use a legit copy of the game. We will not help you if you are using a pirated version of the game.
+
+
+***
+
 ### Is [Team Name] in this mod?
 
 Please refer to the [Included Teams](https://github.com/cfbm/19/wiki/Included-Teams) page of this wiki.
