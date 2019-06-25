@@ -1,0 +1,1 @@
+This page will have all of the common problems getting the mod to work along with their solutions.
