@@ -53,4 +53,12 @@ You need to load the roster. To do this, download the latest one from EA Share:
 7. Select _Load and Delete Files_
 8. Load the _CFBM19_ roster
 
-The latest roster should be loaded. You may have to go to _Load and Delete Files_ every time you open Madden. The roster file is also included with the download for the mod, but that is not guarenteed to be the latest one
+The latest roster should be loaded. You may have to go to _Load and Delete Files_ every time you open Madden. The roster file is also included with the download for the mod, but that is not guarenteed to be the latest one.
+
+### Trying to go into Settings crashes the game
+
+This is caused by trying to use this mod with DX12 enabled. Launch Madden normally (without the mod) and turn the DirectX version to 11.0. Everything should work with the mod enabled after that
+
+### The game acts like it is going to open and then closes immediately
+
+Try disabling any antivirus software you may have.
