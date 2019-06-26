@@ -49,7 +49,7 @@ Sure, go ahead. You may modify the roster however you wish. If you do end up sha
 
 ### May I have access to the actual contents of the mod?
 
-No, as of right now, we are not giving out the source files of the mod.
+No, we are not giving out the source files of the mod.
 
 ***
 
