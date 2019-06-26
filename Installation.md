@@ -39,7 +39,7 @@ And that is it! However, this is not always guaranteed to be the latest version.
 1. Navigate to the Setting Cog
 2. Select _Share & Manage Files_
 3. Select _Download Community Files_
-4. Search (Y) for user ID "dweeks83"
+4. Search _(Y button)_ for user ID "dweeks83"
 5. Select the _CFBM19_ Roster and download
 6. Go back to _Share & Manage Files_
 7. Select _Load and Delete Files_
