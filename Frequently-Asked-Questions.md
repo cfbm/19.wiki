@@ -41,6 +41,12 @@ We will not be officially providing one for this mod. However, anybody is free t
 
 ***
 
+### May I edit the roster or make my own based off of it?
+
+Sure, go ahead. You may modify the roster however you wish. If you do end up sharing it, though, please try to give credit to _dweeks83_ and the CFBM19 team. We would love to see what you come up with!
+
+***
+
 ### May I have access to the actual contents of the mod?
 
 No, as of right now, we are not giving out the source files of the mod.
