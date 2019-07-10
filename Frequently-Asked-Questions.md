@@ -6,7 +6,7 @@ No, this is a mod that only works on the PC version of Madden 19. Modding the co
 
 ###  Does this work on Mac?
 
-No, this is a mod that only works on Windows. You can try getting Windows running on your Mac, but there are no guarantees the game will even run well, or at all.
+No, this is a mod that only works on Windows. You can try getting Windows running on your Mac, but there are no guarantees the game will run well, or even at all.
 
 ***
 
