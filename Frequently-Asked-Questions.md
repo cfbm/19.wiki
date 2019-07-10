@@ -1,18 +1,18 @@
 ###  Does this work on PS4 or Xbox One?
 
-No, this is a mod that only works on the PC version of Madden 19. Modding the console versions of the game is not possible, unfortunately
+No, this is a mod that only works on the PC version of Madden 19. Modding the console versions of the game is not possible, unfortunately.
 
 ***
 
 ###  Does this work on Mac?
 
-No, this is a mod that only works on Windows. You can try getting Windows running on your Mac, but there are no guarentees the game will even run well.
+No, this is a mod that only works on Windows. You can try getting Windows running on your Mac, but there are no guarantees the game will even run well, or at all.
 
 ***
 
 ###  Does this work on pirated copies of Madden?
 
-No, you must use a legit copy of the game. We will not help you if you are using a pirated version of the game.
+No you must use a legitimate, licensed copy of the game. This mod will not work on anything but a legitimate retail copy updated to the latest version of M19. As such, we will not be providing help, support, or assistance of any kind to users attempting to use this mod on any other versions, releases or repacks. If you wish to play this mod, support the developers of madden 19 and buy the game. 
 
 
 ***
@@ -61,11 +61,11 @@ Please join the [Madden Modding Community Discord](https://discord.gg/nwpTCT3) a
 
 ### Does this mod cost money?
 
-The mod itself is available completely free. The only cost to you is purchasing Madden 19 and having a computer that can run the game.
+The mod itself is available completely free of charge, and is provided as is. The only cost to you is purchasing Madden 19 and having a computer capable of running the game.
 
 ***
 
 ### How do I donate to you?
 
-We are not taking donations at this time. Please just share the mod with your friends and enjoy some college football
+We are not taking donations at this time. Please just share the mod with your friends and enjoy some college football.
 
