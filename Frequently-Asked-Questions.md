@@ -49,7 +49,7 @@ Sure, go ahead. You may modify the roster however you wish. If you do end up sha
 
 ### May I have access to the actual contents of the mod?
 
-No, we are not giving out the source files of the mod. We aim to provide the best possible experience to our players, and allowing third party's to make modifications to the base mod file could both negatively impact that experience, as well as potentially expose the end user to unforeseen dangers. 
+No, we are not giving out the source files of the mod. We aim to provide the best possible experience to our players, and allowing a third party to make modifications to the base mod file could both negatively impact that experience, as well as potentially expose the end user to unforeseen dangers. 
 
 ***
 
