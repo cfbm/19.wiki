@@ -2,7 +2,7 @@ Follow along to learn how to successfully install CFBM19 and get to playing.
 
 ## Prerequisites
 
-First, you must make sure that you have a legitimate, licensed copy of Madden NFL 19 for Windows PC. You **cannot** use a pirated copy and you **cannot** use a PS4 or Xbox One.
+First, you must make sure that you have a legitimate copy of Madden NFL 19 for Windows PC. You **cannot** use a pirated or cracked copy and you **cannot** use a PS4 or Xbox One.
 
 ## Video Tutorial
 
