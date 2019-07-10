@@ -31,7 +31,7 @@ No, the list of teams is final.
 
 ### Will this mod work on Madden 20?
 
-No, this mod will not work on Madden 20. We will be working on an updated one for that version of the game. Please keep in mind that modding of Madden requires support within the Frosty Editor program, which will not be the case at the launch of Madden 20. As soon as it is, we will be working on CFBM20.
+No, this mod will not work on Madden 20. We will be working on an updated one for that version of the game. Please keep in mind that modding Madden 20 will require support for the game within the Frosty Editor program, which will not be the case at the launch. As soon as it is, we will be working on CFBM20.
 
 ***
 
